@@ -1,0 +1,4 @@
+interface:
+  display_name: "Universal File Converter"
+  short_description: "Safely convert common files across formats"
+  default_prompt: "Use $universal-file-converter to inspect this file and safely convert it to the requested format."

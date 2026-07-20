@@ -1,0 +1,11 @@
+Universal File Converter was independently implemented in 2026.
+
+The high-level FFmpeg/ImageMagick routing idea was inspired by the MIT-labeled
+"media-processing" Agent Skill originally published in samhvw8/dot-claude and
+later curated in mrgoonie/claudekit-skills:
+
+https://github.com/samhvw8/dot-claude/tree/main/skills/media-processing
+https://github.com/mrgoonie/claudekit-skills/tree/main/.claude/skills/media-processing
+
+This project is not affiliated with or endorsed by those authors. Third-party
+conversion tools retain their own licenses and trademarks.
